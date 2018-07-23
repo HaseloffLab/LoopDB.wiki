@@ -52,3 +52,9 @@ You can alternatively add multiple parts, stored in a multi-line FASTA file. Not
 5. The assembly automatically finishes, when the 3' adapter overhang of the selected part matches the 3' receiver overhang of the plasmid. At this point you will be asked to enter a name for the new part and save it by clicking **Finalise**.
 
 6. If you select a part, which doesn't have a matching overhang you will be presented with an 'Can't find parts to proceed assembly.' message. You can go backward stepwise by clicking the **Back** button in the bottom of the form.
+
+## Understanding assembly protocol
+
+When you select a part with a level higher that zero from you collection, you will see a protocol table below the sequence panel. The number of columns correspond to the number of children parts, that make up the part you've selected. The three rows contain information about the names of the backbone and all the children, the lengths of the complete plasmids and concentration they should be diluted to in order to use them in the standard Loop Assembly protocol (using 1 uL of each of the children parts and 1 uL of the backbone).
+
+We suggest to copy tables of all the parts you want to assemble in one big table, print it out and take to the bench, where it will guide you during the assembly.
