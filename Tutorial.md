@@ -34,3 +34,5 @@ You can alternatively add multiple parts, stored in a multi-line FASTA file. Not
 3. Click on the **Upload** button in the bottom of the form. This should generate a new form with one row per each sequence in the selected FASTA file:
 
 ![](images/tutorial/MultipleForm.png)
+
+4. Select the **Baseseq** and **Backbone** for each of the parts and click on the **Save** button in the bottom of the form. This should add your parts to the corresponding folder in the navigation panel.
