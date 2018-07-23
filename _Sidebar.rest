@@ -1,15 +1,15 @@
-LoopDB
+LoopDB_
 ------
-`Getting Started
-<https://github.com/HaseloffLab/LoopDB/wiki/Getting-Started>`_
-
-`Tables
-<https://github.com/HaseloffLab/LoopDB/wiki/Tables>`_
+- `Getting Started`_
+- `Tables`_
 
 LoopDesigner
 ------------
-`Adding Parts
-<https://>`_
+- `Adding parts`_
+- `Assembling parts`_
 
-`Assembly
-<https://>`_
+.. _LoopDB: https://github.com/HaseloffLab/LoopDB/wiki/
+.. _`Getting Started`: https://github.com/HaseloffLab/LoopDB/wiki/Getting-Started
+.. _Tables: https://github.com/HaseloffLab/LoopDB/wiki/Tables
+.. _`Adding parts`: https://github.com/HaseloffLab/LoopDB/wiki/
+.. _`Assembling parts`: https://github.com/HaseloffLab/LoopDB/wiki/
