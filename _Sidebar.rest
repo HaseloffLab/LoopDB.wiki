@@ -5,6 +5,7 @@ LoopDB_
 
 LoopDesigner
 ------------
+- `Installing LoopDesigner`_
 - `Adding parts`_
 - `Assembling parts`_
 
@@ -13,3 +14,4 @@ LoopDesigner
 .. _Tables: https://github.com/HaseloffLab/LoopDB/wiki/Tables
 .. _`Adding parts`: https://github.com/HaseloffLab/LoopDB/wiki/
 .. _`Assembling parts`: https://github.com/HaseloffLab/LoopDB/wiki/
+.. _`Installing LoopDesigner`: https://github.com/HaseloffLab/LoopDB/wiki/Loop-Designer:-Getting-Started
