@@ -1,0 +1,33 @@
+This tutorial explains how to use LoopDesigner to store and assemble Loop constructs.
+
+## Adding parts
+### Adding one part
+1. Select **Add -> Add part** from the top right menu:
+
+![](images/tutorial/AddPart.png)
+
+This will open an 'Add new part' form in the main area of the designer.
+
+2. Fill in the required information:
+    * **Part name:** Type in a name of a new part.
+    * **GenBank file:** click to select a file, containing the sequence of a new part. Note that it should have no overhangs or flanking restriction sites. They will be added automatically. Alternatively use **Sequence** field to enter the sequence manually.
+    * **Baseseq:** Select one of the Base sequences. This will determine a plasmid for the new part. Most probably you want to select 'L0'. See more info about BaseSeqs on the [Tables](https://github.com/HaseloffLab/LoopDB/wiki/Tables#baseseq-table) page and in [Setting up a schema](https://github.com/HaseloffLab/LoopDB/wiki/Loop-Designer:-Getting-Started#setting-up-a-schema) section.
+    * **Backbone:** Select one of the Backbones. This will determine the adapter overhangs to use for the new part.
+
+3. Click on 'Save' button in the bottom of the form. If no errors appear, you will be able to find your new part in the corresponding folder in the navigation panel:
+
+![](images/tutorial/Navigate.png)
+
+4. Click on the part to view its sequence and a plasmid map. Use action buttons above the plasmid map to edit the name of the part, download the complete sequence of the plasmid or delete it:
+
+![](images/tutorial/Operate.png)
+
+### Adding multiple parts
+
+You can alternatively add multiple parts, stored in a multi-line FASTA file. Note that, as in case with one part, the sequences should be bare, i.e. contain no sequences of the plasmid, restriction enzyme sites or overhangs.
+
+1. Select **Add -> Add multiple parts** in the top right menu:
+
+![](images/tutorial/AddMultiple.png)
+
+2. 
