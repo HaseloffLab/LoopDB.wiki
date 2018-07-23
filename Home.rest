@@ -5,7 +5,8 @@ LoopDB is a module for creating and storing DNA parts for Loop Assembly. It come
 schema for implementing original Loop Assembly protocol, but is completely general and allows
 alternative schema definitions ( see *manual-example* ).
 
-For a quick introduction please read the **Getting started** section. Have a look at the **Tables**
+For a quick introduction please read the `Getting started section
+<https://github.com/HaseloffLab/LoopDB/wiki/Getting-Started>`_. Have a look at the **Tables**
 section for a brief description of the underlying data structure. Check out example folders with
 some code to get you started. You can clone just `examples` branch, without the sorce code by
 
