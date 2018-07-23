@@ -1,6 +1,3 @@
-Welcome to LoopDB Wiki
-======================
-
 LoopDB is a module for creating and storing DNA parts for Loop Assembly. It comes with a prebuilt
 schema for implementing original Loop Assembly protocol, but is completely general and allows
 alternative schema definitions ( see *manual-example* ).
