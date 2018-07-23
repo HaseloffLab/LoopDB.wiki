@@ -6,12 +6,16 @@ LoopDB_
 LoopDesigner
 ------------
 - `Getting Started with LoopDesigner`_
-- `Adding parts`_
-- `Assembling parts`_
+- `Tutorial`_
+   - `Adding parts`_
+   - `Assembling parts`_
+   - `Understanding assembly protocol`_
 
 .. _LoopDB: https://github.com/HaseloffLab/LoopDB/wiki/
 .. _`Getting Started`: https://github.com/HaseloffLab/LoopDB/wiki/Getting-Started
 .. _Tables: https://github.com/HaseloffLab/LoopDB/wiki/Tables
 .. _`Adding parts`: https://github.com/HaseloffLab/LoopDB/wiki/
+.. _`Tutorial` : https://github.com/HaseloffLab/LoopDB/wiki/
 .. _`Assembling parts`: https://github.com/HaseloffLab/LoopDB/wiki/
 .. _`Getting Started with LoopDesigner`: https://github.com/HaseloffLab/LoopDB/wiki/Loop-Designer:-Getting-Started
+.. _`Understanding assembly protocol` : https://github.com/HaseloffLab/LoopDB/wiki/
