@@ -26,7 +26,7 @@ This will open an 'Add new part' form in the main area of the designer.
 
 You can alternatively add multiple parts, stored in a multi-line FASTA file. Note that, as in case with one part, the sequences should be bare, i.e. contain no sequences of the plasmid, restriction enzyme sites or overhangs.
 
-1. Select **Add -> Add multiple parts** in the top right menu:
+1. Select **Add -> Add multiple parts** from the top right menu:
 
 ![](images/tutorial/AddMultiple.png)
 
@@ -36,3 +36,19 @@ You can alternatively add multiple parts, stored in a multi-line FASTA file. Not
 ![](images/tutorial/MultipleForm.png)
 
 4. Select the **Baseseq** and **Backbone** for each of the parts and click on the **Save** button in the bottom of the form. This should add your parts to the corresponding folder in the navigation panel.
+
+## Assembling parts
+
+1. Select **Add -> Assemble part** from the top right menu:
+
+![](images/tutorial/AssemblePart.png)
+
+2. This will open an 'Assemble new part' form in the main area of the designer.
+
+3. Start by selecting the **Backbone** you want to use for the assembly.
+
+4. You will be then asked to select the first part for the assembly. On this and consecutive steps the choice of parts will be limited to those, having a 5' adapter overhang matching the 3' adapter overhang of the previous part, or the 5' receiver overhang of the selected backbone for the first part. If you have a part in your collection, but it is not it the list, check that it has the right backbone assigned and that you are selecting it on the right step of the assembly.
+
+5. The assembly automatically finishes, when the 3' adapter overhang of the selected part matches the 3' receiver overhang of the plasmid. At this point you will be asked to enter a name for the new part and save it by clicking **Finalise**.
+
+6. If you select a part, which doesn't have a matching overhang you will be presented with an 'Can't find parts to proceed assembly.' message. You can go backward stepwise by clicking the **Back** button in the bottom of the form.
