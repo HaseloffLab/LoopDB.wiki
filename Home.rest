@@ -6,7 +6,8 @@ schema for implementing original Loop Assembly protocol, but is completely gener
 alternative schema definitions ( see *manual-example* ).
 
 For a quick introduction please read the `Getting started section
-<https://github.com/HaseloffLab/LoopDB/wiki/Getting-Started>`_. Have a look at the **Tables**
+<https://github.com/HaseloffLab/LoopDB/wiki/Getting-Started>`_. Have a look at the `Tables
+<https://github.com/HaseloffLab/LoopDB/wiki/Tables>`_
 section for a brief description of the underlying data structure. Check out example folders with
 some code to get you started. You can clone just `examples` branch, without the sorce code by
 
