@@ -14,7 +14,7 @@ This will open an 'Add new part' form in the main area of the designer.
     * **Baseseq:** Select one of the Base sequences. This will determine a plasmid for the new part. Most probably you want to select 'L0'. See more info about BaseSeqs on the [Tables](https://github.com/HaseloffLab/LoopDB/wiki/Tables#baseseq-table) page and in [Setting up a schema](https://github.com/HaseloffLab/LoopDB/wiki/Loop-Designer:-Getting-Started#setting-up-a-schema) section.
     * **Backbone:** Select one of the Backbones. This will determine the adapter overhangs to use for the new part.
 
-3. Click on 'Save' button in the bottom of the form. If no errors appear, you will be able to find your new part in the corresponding folder in the navigation panel:
+3. Click on the **Save** button in the bottom of the form. If no errors appear, you will be able to find your new part in the corresponding folder in the navigation panel:
 
 ![](images/tutorial/Navigate.png)
 
@@ -30,4 +30,7 @@ You can alternatively add multiple parts, stored in a multi-line FASTA file. Not
 
 ![](images/tutorial/AddMultiple.png)
 
-2. 
+2. Click inside **FASTA file** field and select the file you want to upload.
+3. Click on the **Upload** button in the bottom of the form. This should generate a new form with one row per each sequence in the selected FASTA file:
+
+![](images/tutorial/MultipleForm.png)
