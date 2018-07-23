@@ -1,10 +1,10 @@
 LoopDB
 ------
 `Getting Started
-<https://>`_
+<https://github.com/HaseloffLab/LoopDB/wiki/Getting-Started>`_
 
 `Tables
-<https://>`_
+<https://github.com/HaseloffLab/LoopDB/wiki/Tables>`_
 
 LoopDesigner
 ------------
